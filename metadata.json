@@ -1,0 +1,8 @@
+{
+  "name": "Glucose Run: Cellular Respiration ATP Adventure",
+  "description": "An interactive 2D educational platformer and collect-and-deliver adventure through Glycolysis, Pyruvate Processing, the Krebs Cycle, the Electron Transport Chain, and the ATP Factory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
